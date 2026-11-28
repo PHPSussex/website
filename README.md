@@ -61,6 +61,10 @@ To enable this on a repository (including forks):
    **Repository admin** role to the bypass list so maintainers can
    still push directly to `main`.
 
+## Artwork
+The Figma design file containing cover slide templates can be
+found under the `/artwork` directory. 
+
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
